@@ -1,0 +1,151 @@
+edition,domain,type,answers,questions,surfaces
+2026-12-28,youtube.com,video,21,8,gemini
+2026-12-28,gov.br,health-science-gov,6,2,chatgpt perplexity
+2026-12-28,flexform.com.br,brand,6,1,chatgpt gemini
+2026-12-28,nespresso.com,brand,6,1,chatgpt gemini perplexity
+2026-12-28,rtings.com,media,6,1,gemini perplexity
+2026-12-28,estadao.com.br,media,5,4,gemini perplexity
+2026-12-28,aceletech.com.br,unclassified,5,2,gemini
+2026-12-28,wsava.org,health-science-gov,5,1,chatgpt perplexity
+2026-12-28,mercadolivre.com.br,store,4,3,chatgpt gemini
+2026-12-28,techtudo.com.br,media,4,3,perplexity
+2026-12-28,promobit.com.br,store,4,2,gemini
+2026-12-28,cafeteiratech.com.br,unclassified,4,1,gemini perplexity
+2026-12-28,br.my-best.com,media,3,2,perplexity
+2026-12-28,cozinhaup.com.br,unclassified,3,2,gemini
+2026-12-28,opinioescertificadas.com.br,unclassified,3,2,gemini
+2026-12-28,abril.com.br,media,3,1,gemini
+2026-12-28,acozinhaquefala.com.br,unclassified,3,1,gemini
+2026-12-28,avisto.com.br,unclassified,3,1,gemini
+2026-12-28,canaltech.com.br,media,3,1,gemini
+2026-12-28,clubedototo.com.br,unclassified,3,1,gemini
+2026-12-28,cobasi.com.br,store,3,1,gemini
+2026-12-28,eletrosinter.com.br,unclassified,3,1,gemini
+2026-12-28,elle.com.br,media,3,1,gemini
+2026-12-28,exame.com,media,3,1,gemini
+2026-12-28,jacotei.com.br,store,3,1,gemini
+2026-12-28,jbl.com.br,brand,3,1,chatgpt gemini
+2026-12-28,jivochat.com.br,unclassified,3,1,gemini
+2026-12-28,jorgecoluna.com.br,unclassified,3,1,gemini
+2026-12-28,laroche-posay.com.br,brand,3,1,chatgpt perplexity
+2026-12-28,melhores.com,unclassified,3,1,gemini
+2026-12-28,mondial.com.br,brand,3,1,chatgpt
+2026-12-28,mundoconectado.com.br,media,3,1,gemini
+2026-12-28,oster.com.br,brand,3,1,chatgpt gemini
+2026-12-28,paguemenos.com.br,store,3,1,gemini
+2026-12-28,petlove.com.br,store,3,1,gemini
+2026-12-28,philips.com.br,brand,3,1,chatgpt
+2026-12-28,pubmed.ncbi.nlm.nih.gov,health-science-gov,3,1,perplexity
+2026-12-28,reviewdevalor.com.br,unclassified,3,1,gemini perplexity
+2026-12-28,vinhoebrasa.com.br,unclassified,3,1,gemini
+2026-12-28,reddit.com,forum,2,2,gemini
+2026-12-28,alexandrejaccard.com.br,unclassified,2,1,gemini
+2026-12-28,amigodepata.com.br,unclassified,2,1,perplexity
+2026-12-28,clinicasalati.com.br,unclassified,2,1,gemini
+2026-12-28,collectania.com.br,unclassified,2,1,gemini
+2026-12-28,compraseguraedescomplicada.com,unclassified,2,1,gemini
+2026-12-28,dell.com,brand,2,1,gemini
+2026-12-28,draelisabetegricheno.com.br,unclassified,2,1,gemini
+2026-12-28,drjuanaquino.com.br,unclassified,2,1,gemini
+2026-12-28,forbes.com.br,media,2,1,gemini
+2026-12-28,irunfar.com,media,2,1,gemini
+2026-12-28,komforthouse.com.br,unclassified,2,1,gemini
+2026-12-28,lance.com.br,media,2,1,gemini perplexity
+2026-12-28,lenovo.com,brand,2,1,chatgpt gemini
+2026-12-28,linhasdecuidado.saude.gov.br,health-science-gov,2,1,chatgpt
+2026-12-28,melhoron.com.br,unclassified,2,1,gemini
+2026-12-28,metropoles.com,media,2,1,gemini
+2026-12-28,olhardigital.com.br,media,2,1,perplexity
+2026-12-28,petlumiere.com.br,unclassified,2,1,gemini
+2026-12-28,petz.com.br,store,2,1,gemini
+2026-12-28,policolchoes.com.br,unclassified,2,1,gemini
+2026-12-28,portaldosbichos.com.br,unclassified,2,1,gemini
+2026-12-28,premierpet.com.br,brand,2,1,chatgpt
+2026-12-28,promotop.net,store,2,1,gemini
+2026-12-28,purina.com.br,brand,2,1,chatgpt
+2026-12-28,revistapet.com.br,unclassified,2,1,gemini
+2026-12-28,rima.org,unclassified,2,1,chatgpt
+2026-12-28,samsclub.com.br,store,2,1,gemini
+2026-12-28,sbd.org.br,health-science-gov,2,1,perplexity
+2026-12-28,shokz.com,brand,2,1,chatgpt gemini
+2026-12-28,tecnoblog.net,media,2,1,perplexity
+2026-12-28,trendmundi.com,unclassified,2,1,gemini
+2026-12-28,valeatomada.com.br,unclassified,2,1,perplexity
+2026-12-28,220triathlon.com,media,1,1,gemini
+2026-12-28,7melhores.com,unclassified,1,1,perplexity
+2026-12-28,aad.org,health-science-gov,1,1,chatgpt
+2026-12-28,acesso.mte.gov.br,health-science-gov,1,1,chatgpt
+2026-12-28,adatina.com,brand,1,1,gemini
+2026-12-28,artflam.com.br,unclassified,1,1,gemini
+2026-12-28,belezanaweb.com.br,store,1,1,gemini
+2026-12-28,biodermabrasil.com,brand,1,1,chatgpt
+2026-12-28,cadeiraescritorio.com.br,unclassified,1,1,gemini
+2026-12-28,cadence.com.br,brand,1,1,chatgpt
+2026-12-28,caretobeauty.com,store,1,1,gemini
+2026-12-28,cartacapital.com.br,media,1,1,gemini
+2026-12-28,cnet.com,media,1,1,gemini
+2026-12-28,cnn.com,media,1,1,gemini
+2026-12-28,cnnbrasil.com.br,media,1,1,gemini
+2026-12-28,compralegal.com.br,unclassified,1,1,perplexity
+2026-12-28,comprasbrasil.net,unclassified,1,1,perplexity
+2026-12-28,dermaclub.com.br,unclassified,1,1,gemini
+2026-12-28,disconecta.com.br,unclassified,1,1,gemini
+2026-12-28,drflavioporto.com.br,unclassified,1,1,gemini
+2026-12-28,drogasil.com.br,store,1,1,perplexity
+2026-12-28,drogasmil.com.br,store,1,1,gemini
+2026-12-28,empirepet.com.br,unclassified,1,1,gemini
+2026-12-28,epocacosmeticos.com.br,store,1,1,gemini
+2026-12-28,eucerin.com.br,brand,1,1,chatgpt
+2026-12-28,fabrispuma.com.br,unclassified,1,1,gemini
+2026-12-28,globo.com,media,1,1,gemini
+2026-12-28,guiacolchaoecama.com.br,unclassified,1,1,gemini
+2026-12-28,guiaculinaria.com.br,unclassified,1,1,gemini
+2026-12-28,hubcafereview.com.br,unclassified,1,1,gemini
+2026-12-28,intensivefisiopilates.com.br,unclassified,1,1,gemini
+2026-12-28,jurovalendo.com.br,unclassified,1,1,gemini
+2026-12-28,kabum.com.br,store,1,1,gemini
+2026-12-28,kingstarcolchoes.com.br,unclassified,1,1,gemini
+2026-12-28,lekssa.com.br,unclassified,1,1,gemini
+2026-12-28,liderancacomvalores.com.br,unclassified,1,1,perplexity
+2026-12-28,link.springer.com,health-science-gov,1,1,perplexity
+2026-12-28,loja.premierpet.com.br,brand,1,1,chatgpt
+2026-12-28,m.magazineluiza.com.br,store,1,1,chatgpt
+2026-12-28,magazineluiza.com.br,store,1,1,gemini
+2026-12-28,maxflex.com.br,brand,1,1,gemini
+2026-12-28,mayoclinic.org,health-science-gov,1,1,perplexity
+2026-12-28,melhorcoffee.com,unclassified,1,1,perplexity
+2026-12-28,meltz.com.br,unclassified,1,1,perplexity
+2026-12-28,meucomputadorinformatica.com.br,unclassified,1,1,gemini
+2026-12-28,msdvetmanual.com,health-science-gov,1,1,perplexity
+2026-12-28,ndmais.com.br,media,1,1,gemini
+2026-12-28,nhs.uk,health-science-gov,1,1,chatgpt
+2026-12-28,nytimes.com,media,1,1,perplexity
+2026-12-28,oguiacompra.com.br,unclassified,1,1,perplexity
+2026-12-28,ojeitocerto.com.br,unclassified,1,1,gemini
+2026-12-28,ortobomgoiania.com.br,unclassified,1,1,gemini
+2026-12-28,panvel.com,store,1,1,gemini
+2026-12-28,pataaprova.com,unclassified,1,1,perplexity
+2026-12-28,querobolsa.com.br,unclassified,1,1,gemini
+2026-12-28,querotop.com.br,unclassified,1,1,perplexity
+2026-12-28,qynthor.com.br,unclassified,1,1,perplexity
+2026-12-28,radardebeleza.com.br,unclassified,1,1,gemini
+2026-12-28,royalcanin.com,brand,1,1,chatgpt
+2026-12-28,runnersworld.com,media,1,1,chatgpt
+2026-12-28,runningxpert.com,unclassified,1,1,gemini
+2026-12-28,saude.abril.com.br,media,1,1,perplexity
+2026-12-28,sciencedirect.com,health-science-gov,1,1,chatgpt
+2026-12-28,sensetup.com.br,unclassified,1,1,gemini
+2026-12-28,shop.samsung.com,brand,1,1,chatgpt
+2026-12-28,site.fastshop.com.br,store,1,1,perplexity
+2026-12-28,sonhostore.com.br,unclassified,1,1,gemini
+2026-12-28,sosracoes.com.br,unclassified,1,1,gemini
+2026-12-28,soundguys.com,media,1,1,gemini
+2026-12-28,techgearlab.com,media,1,1,chatgpt
+2026-12-28,techradar.com,media,1,1,perplexity
+2026-12-28,tf.com.br,unclassified,1,1,chatgpt
+2026-12-28,thelancet.com,health-science-gov,1,1,perplexity
+2026-12-28,torrado.com.br,unclassified,1,1,gemini
+2026-12-28,tst.jus.br,health-science-gov,1,1,perplexity
+2026-12-28,vichy.com.br,brand,1,1,chatgpt
+2026-12-28,vidamaispratica.com.br,unclassified,1,1,perplexity
+2026-12-28,walita.com.br,brand,1,1,chatgpt

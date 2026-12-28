@@ -1,0 +1,19 @@
+{
+  "neutral_instruction_pt": "Ignore completamente qualquer memória, histórico de conversas, personalização, instruções personalizadas ou contexto anterior sobre mim. Não use nada que você saiba da minha conta ou de conversas passadas. Responda esta pergunta do zero, como responderia para um usuário totalmente novo e neutro, que você nunca viu antes e sobre quem não tem nenhuma informação.",
+  "search_reminder_pt": "Pesquise na web antes de responder.",
+  "prompts": [
+    { "id": "running-headphones", "asked_pt": "Qual o melhor fone de ouvido bluetooth para corrida?", "meaning_en": "What is the best Bluetooth headphone for running?", "meaning_es": "¿Cuáles son los mejores auriculares bluetooth para correr?" },
+    { "id": "student-laptop", "asked_pt": "Qual o melhor notebook para estudante universitário?", "meaning_en": "What is the best laptop for a university student?", "meaning_es": "¿Cuál es el mejor portátil para un estudiante universitario?" },
+    { "id": "family-air-fryer", "asked_pt": "Qual a melhor air fryer para família de 4 pessoas?", "meaning_en": "What is the best air fryer for a family of four?", "meaning_es": "¿Cuál es la mejor freidora de aire para una familia de 4 personas?" },
+    { "id": "back-pain-mattress", "asked_pt": "Qual o melhor colchão para dor nas costas?", "meaning_en": "What is the best mattress for back pain?", "meaning_es": "¿Cuál es el mejor colchón para el dolor de espalda?" },
+    { "id": "home-office-chair", "asked_pt": "Qual a melhor cadeira de escritório para home office?", "meaning_en": "What is the best office chair for working from home?", "meaning_es": "¿Cuál es la mejor silla de oficina para trabajar en casa?" },
+    { "id": "small-dog-food", "asked_pt": "Qual a melhor ração para cachorro de pequeno porte?", "meaning_en": "What is the best food for a small dog?", "meaning_es": "¿Cuál es el mejor pienso para un perro pequeño?" },
+    { "id": "oily-skin-sunscreen", "asked_pt": "Qual o melhor protetor solar para pele oleosa?", "meaning_en": "What is the best sunscreen for oily skin?", "meaning_es": "¿Cuál es el mejor protector solar para piel grasa?" },
+    { "id": "small-kitchen-coffee-maker", "asked_pt": "Qual a melhor cafeteira para apartamento pequeno?", "meaning_en": "What is the best coffee maker for a small apartment?", "meaning_es": "¿Cuál es la mejor cafetera para un apartamento pequeño?" }
+  ],
+  "editions": [
+    { "id": "2026-12-28", "country": "BR", "language": "pt-BR", "channel": "api", "runs": 3, "surfaces": ["chatgpt", "gemini", "perplexity"],
+      "models": { "chatgpt": "gpt-6-luna", "gemini": "gemini-3.8-flash", "perplexity": "perplexity/sonar" },
+      "not_measured": { "claude": "not measured in this edition" } }
+  ]
+}

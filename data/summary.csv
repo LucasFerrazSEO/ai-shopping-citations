@@ -1,0 +1,5 @@
+edition,surface,valid_answers,answers_with_source,citations,domains_per_answer,distinct_domains,type_store,type_brand,type_media,type_video,type_forum,type_health_science_gov,type_unclassified
+2026-12-28,chatgpt,24,24,53,2.21,32,4,32,2,0,0,12,3
+2026-12-28,gemini,24,24,191,7.96,96,30,12,37,21,2,0,89
+2026-12-28,perplexity,24,23,57,2.38,38,2,3,19,0,0,15,18
+2026-12-28,all,72,71,301,4.18,150,36,47,58,21,2,27,110

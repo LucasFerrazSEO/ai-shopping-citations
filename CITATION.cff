@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+type: dataset
+title: "ai-shopping-citations"
+abstract: "Open data on the sites that AI assistants cite in shopping questions. By Lucas Ferraz."
+version: "1.0.0"
+date-released: 2026-12-28
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: CC-BY-4.0
+repository-code: "https://github.com/LucasFerrazSEO/ai-shopping-citations"
+url: "https://lucasferraz.com"
+keywords:
+  - ai-search
+  - ai-citations
+  - generative-engine-optimization
+  - shopping
+  - open-data
